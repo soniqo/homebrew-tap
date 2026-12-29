@@ -1,9 +1,9 @@
 class Speech < Formula
   desc "AI speech models for Apple Silicon — ASR, TTS, speech-to-speech"
   homepage "https://github.com/soniqo/speech-swift"
-  url "https://github.com/soniqo/speech-swift/releases/download/v0.0.30/speech-macos-arm64.tar.gz"
-  version "0.0.30"
-  sha256 "1575a38aab625f5974e169f81aa5d22025f60d44f53ebe32076d43608274bf47"
+  url "https://github.com/soniqo/speech-swift/releases/download/v0.0.31/speech-macos-arm64.tar.gz"
+  version "0.0.31"
+  sha256 "470f347108802f40458fc0aa8fa32742d7be43170c35af96a8e55cb8af68f0b1"
   license "Apache-2.0"
 
   depends_on arch: :arm64
